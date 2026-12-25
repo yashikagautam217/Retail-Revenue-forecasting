@@ -23,7 +23,7 @@ To analyze retail data and understand revenue trends using Excel.
 
 Project File
 
-Retail_Revenue_Forecasting_Excel_Project.xlsx
+-<a href="https://github.com/yashikagautam217/Retail-Revenue-forecasting/blob/main/Retail_Revenue_Forecasting_Excel_Project.xlsx">project_file</a>
 
 Skills Demonstrated
 
