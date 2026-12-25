@@ -25,6 +25,10 @@ Project File
 
 -<a href="https://github.com/yashikagautam217/Retail-Revenue-forecasting/blob/main/Retail_Revenue_Forecasting_Excel_Project.xlsx">project_file</a>
 
+Project Dashboard
+
+<a href="https://github.com/yashikagautam217/Retail-Revenue-forecasting/blob/main/Dashboard.jpeg">Dashboard</a>
+
 Skills Demonstrated
 
 - Excel data analysis
