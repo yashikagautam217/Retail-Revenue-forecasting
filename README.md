@@ -1,6 +1,6 @@
 # Retail Revenue Forecasting – Excel Project
 
-Project Overview
+## Project Overview
 
 This project focuses on retail revenue forecasting and data analysis using Microsoft Excel.
 
