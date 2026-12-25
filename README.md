@@ -35,3 +35,8 @@ Skills Demonstrated
 - Data interpretation
 - Revenue analysis
 - Dashboard creation
+
+## Conclusion
+This project demonstrates how Microsoft Excel can be used for basic exploratory data analysis and simple sales forecasting. Charts make sales patterns easier to understand and can support planning. The forecast is an estimate and should not be treated as a guaranteed future result.
+## Limitation
+The dataset is illustrative and the forecast uses a simple linear trend. Real business data and additional factors such as holidays, discounts, seasonality and market conditions would be needed for a more reliable forecast.
